@@ -3,7 +3,7 @@ name: ForkY Master Executor
 on:
   workflow_dispatch:
   schedule:
-    - cron: "29 3 * * *"
+    - cron: "59 2 * * *"
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
